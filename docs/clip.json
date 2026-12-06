@@ -1,0 +1,44 @@
+{
+ "ref": {
+  "adherence": 0.33864548802375793,
+  "adherence_long": 0.3348839581012726,
+  "adherence_short": 0.3489271104335785,
+  "sim_to_ref": 1.0
+ },
+ "bf16": {
+  "adherence": 0.33902838826179504,
+  "adherence_long": 0.33552658557891846,
+  "adherence_short": 0.34860002994537354,
+  "sim_to_ref": 0.9907842874526978
+ },
+ "Q8_0": {
+  "adherence": 0.33985280990600586,
+  "adherence_long": 0.3365645110607147,
+  "adherence_short": 0.3488408625125885,
+  "sim_to_ref": 0.9880493879318237
+ },
+ "Q6_K": {
+  "adherence": 0.3391599953174591,
+  "adherence_long": 0.3356829285621643,
+  "adherence_short": 0.3486640155315399,
+  "sim_to_ref": 0.9828812479972839
+ },
+ "Q5_K_M": {
+  "adherence": 0.339085191488266,
+  "adherence_long": 0.33620893955230713,
+  "adherence_short": 0.34694704413414,
+  "sim_to_ref": 0.9809666275978088
+ },
+ "Q4_K_M": {
+  "adherence": 0.33874526619911194,
+  "adherence_long": 0.3349040746688843,
+  "adherence_short": 0.3492444157600403,
+  "sim_to_ref": 0.9706043004989624
+ },
+ "seed_baseline": {
+  "sim_to_ref": 0.9458096623420715
+ },
+ "wrong_prompt_baseline": {
+  "adherence": 0.1742008477449417
+ }
+}

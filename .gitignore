@@ -1,0 +1,16 @@
+app/env/
+app/models/
+app/data/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.sqlite3*
+# eval / quantization work dirs
+tools/quantize/work/
+*.gguf
+*.safetensors
